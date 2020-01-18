@@ -13,15 +13,15 @@ for more information about how our project work, we invite you to look in our wi
 
 In this project we used the following departments:
 
-# GameClient- #
+## GameClient- 
 
-# Data structure- #
+## Data structure- 
 
-# algorithms- #
+## algorithms- 
 
-# gui- #
+## gui- 
 
-# Tests- #
+## Tests- 
 
 
 
