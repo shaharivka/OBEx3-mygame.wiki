@@ -9,6 +9,7 @@ of different point value).
 In this project you can choose:
 1) Playing a manual game-the ability to choose where each robot starts and where it progresses at each stage).
 2) Playing the automatic game-where the robots will go and play alone to collect as much score as possible.
+
 for more information about how our project work, we invite you to look in our wiki page.
 
 In this project we used the following departments:
