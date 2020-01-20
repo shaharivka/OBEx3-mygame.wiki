@@ -97,7 +97,7 @@ GetE: This method will give us the collection of edges in the graph.
 GetMC: brings the modeCount
 
 2.Fruits: this class creating a fruits object. in that way we can take the fruits info from the server .
-wherefruit: this method will search on witch edge the we have the fruit. she will use the method distance to get the closest  edge.
+wherefruit: this method will search on witch edge the we have the fruit. It will use the method distance to get the closest  edge.
 
 3. GraphListener: uptade the graph info.
 4. JsonParsing: help us to read info fron json
