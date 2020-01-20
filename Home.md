@@ -14,7 +14,7 @@ In this project you can choose:
 In this project we used the following departments:
 
 ### GameClient- 
-we have 5 classes :
+we have 5 main classes :
 1. Playingthegame: In this class the player choose the game he wants to play- from [0-23]
   chose if it is an automatic game or a manual game. 
   if it is an automatic game- the player could see how the game actually works   
@@ -85,7 +85,7 @@ movemanual:This function represents the movement of a manual game:
 run: this method repaint .in that way we can see all changes in the server in live
 
 ### Data structure- 
-we have 8 classes :
+we have 8 main  classes :
 1. DGraph: A graph builts by points and edges. Each graph contain a collection of node and a collectiom of edges, Our information of nodes and edges is saves on HashMaps to helps us gets information effectively.
 main methods:
 AddNode: This method will add a node to the graph.
