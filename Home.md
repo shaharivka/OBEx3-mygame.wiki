@@ -20,6 +20,7 @@ we have 5 main classes :
   if it is an automatic game- the player could see how the game actually works   
   and if it is a manual game the player will have the options to choose thing by himself- where are the robots and where  
   will each robot will go.
+
 2.AutomaticGame:
 This class represents an automatic game:
    In this class we have one function: "automatic"
@@ -29,6 +30,7 @@ This class represents an automatic game:
   after the game is starting the function uses the function "moveRobots" until the end 
   of the game.
 3. MyGameGUI:
+
 This class represents a graphical appearance, showing the user the game he had chosen to play.
 our fanction:
 scale: if we want to see our points in jframe we have to sent our points to our scale fanction.
@@ -48,6 +50,7 @@ placeontheline: This function is a function that helps our "paint" function,
 	  The function is using the "addrobotbyclick" function,
 	  and after placing the robot the game is starting and the function is 
 	  using the "movemanual" function to play the game 
+
 4. algo:
 This class represents the algorithms that are being used at our games:
 placing the robots, moving the robot,how much robots we have, scale that helps us with our Gui,
@@ -80,6 +83,14 @@ movemanual:This function represents the movement of a manual game:
 	  had clicked- this is the robot we will going to move.
 	  we will pass all over our nodes and see witch nodes is the closest to the place where the player 
 	  had clicked- this is the place we will send the robot.
+
+This is an example of the games that are playing by this algotitms.
+you can see some of our best scores on different games:
+
+![cca2aab0-158a-4571-a384-1b8f8ebf88a8](https://user-images.githubusercontent.com/57682267/72981320-2d989180-3de5-11ea-9dfa-464d55a3a9ee.jpg)
+
+
+
 5. timethread: This class is a thread that helps us repaint while the game is running,
  it lets us see the game and the changes of the robots and fruits places.
 run: this method repaint .in that way we can see all changes in the server in live
