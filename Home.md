@@ -100,6 +100,12 @@ for example:
 
 
  
+And at the end of the game you can see all of our scores of the games:
+
+
+![אחרונה לוויקי](https://user-images.githubusercontent.com/57682267/73016515-a79d3a80-3e26-11ea-93e2-85a16e88bbe8.png)
+
+
 
 
 
