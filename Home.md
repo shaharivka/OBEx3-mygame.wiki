@@ -89,6 +89,11 @@ you can see some of our best scores on different games:
 
 ![cca2aab0-158a-4571-a384-1b8f8ebf88a8](https://user-images.githubusercontent.com/57682267/72981320-2d989180-3de5-11ea-9dfa-464d55a3a9ee.jpg)
 
+#################################
+
+every time that you will play in the end of the game we will tell you your score and where you stand regard all the player.
+for example 
+
 
 
 5. timethread: This class is a thread that helps us repaint while the game is running,
