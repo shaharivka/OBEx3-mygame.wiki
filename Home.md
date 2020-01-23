@@ -94,7 +94,11 @@ you can see some of our best scores on different games:
 every time that you will play in the end of the game we will tell you your score and where you stand regard all the player.
 for example:
 
+
+
 ![יחס](https://user-images.githubusercontent.com/57682267/73005392-8f6ef080-3e11-11ea-9502-07269612773b.png)
+
+
  
 
 
