@@ -127,6 +127,17 @@ If the graph is connect the Tsp function works as follows:
 we go over the list of targets that we got, with 2 pointers, one pointer that stands on the “src” node and one function that stands on the “dest” node. each time we will call the Shortpass function and mark this node(tag) as a node that we already visit it. and then delete this node that we marked from the return list, in that way we will go over all the targets that we got.
 
 
+### utils-
+kml_Logger class:
+This class represnt our work as a kml file, a file you can open on the app Google erth, and see the movement 
+if the robot. In this class we uses the place mark of the robot om different time , and wrote it to a string 
+that represent a KML file.
+
+for example:
+
+![google](https://user-images.githubusercontent.com/57682267/72981005-6421dc80-3de4-11ea-935b-1f6e4f3e0f06.png)
+
+
 ### Tests- 
 we have tests to examine our work.
 
